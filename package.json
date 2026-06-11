@@ -1,0 +1,16 @@
+{
+  "name": "tgsentry",
+  "version": "1.0.0",
+  "description": "Telegram folder attention monitor — flags chats waiting on you, drafts replies. READ-ONLY against Telegram.",
+  "type": "module",
+  "bin": {
+    "tgsentry": "tgsentry.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "commander": "12.1.0"
+  },
+  "license": "MIT"
+}

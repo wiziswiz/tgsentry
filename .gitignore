@@ -1,0 +1,13 @@
+node_modules/
+*.log
+*.session
+*.session-journal
+*.db
+config.json
+telegram-api.json
+latest.json
+tmp/
+/tmp/
+*.tmp
+.DS_Store
+BUILD_SPEC.md
